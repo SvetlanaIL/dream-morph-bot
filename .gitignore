@@ -1,0 +1,41 @@
+# Зависимости
+node_modules/
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (для face-service, если нужно)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+*.egg-info/
+
+# Docker
+.dockerignore
+
+# Прочее
+*.bak
+*.tmp
+dist/
+build/
